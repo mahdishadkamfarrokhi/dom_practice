@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Syne+Mono&family=Tourney:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+	--tourney: "Tourney", sans-serif;
+	--syne: "Syne Mono", monospace;
+	--red: #d62246;
+	--teal: #0e7c7b;
+	--purple: #4b1d3f;
+	--mint: #d4f4dd;
+}
+
+h1,
+h2 {
+	font-family: var(--tourney);
+	color: var(--purple);
+}
+
+body {
+	font-family: var(--syne);
+	background-color: var(--mint);
+	color: var(--teal);
+}
+
+h1 {
+	text-align: center;
+}
+
+#add-message-section h2 {
+	text-align: center;
+}
+#add-message-section {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 100%;
+}
+
+#message-input {
+	width: 75%;
+	font-family: var(--syne);
+	color: var(--purple);
+	font-size: 18px;
+}
+
+.new-message-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	width: 75%;
+}
+
+#add-message-button {
+	appearance: none;
+	background-color: var(--teal);
+	border-radius: 15px;
+	box-sizing: border-box;
+	color: var(--mint);
+	cursor: pointer;
+	font-family: var(--tourney);
+	font-size: 22px;
+	font-weight: 600;
+	outline: none;
+	padding: 4px;
+	text-align: center;
+	text-decoration: none;
+	width: 50%;
+}
+
+#add-message-button:disabled {
+	pointer-events: none;
+	cursor: none;
+	background-color: var(--mint);
+	color: var(--red);
+	opacity: 50%;
+}
+
+#add-message-button:hover {
+	box-shadow: rgba(0, 0, 0, 0.25) 0 2px 4px;
+	transform: translateY(-1px);
+}
+
+#add-message-button:active {
+	box-shadow: none;
+	transform: translateY(0);
+}
+
+.error {
+	margin: 0;
+	color: var(--red);
+}
+
+.hide {
+	display: none;
+}
+
+#message-section {
+	padding: 16px;
+}
+
+.message-container {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.message-container p {
+	border: 2px solid var(--purple);
+	border-radius: 4px;
+	margin: 2px;
+	padding: 4px;
+}
