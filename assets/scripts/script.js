@@ -4,7 +4,7 @@ const errorEl = document.querySelector(".error")
 console.log(errorEl)
 
 // STEP 1
-// Establish an array called `data`, which contains the test from
+// Establish an array called `data`, which contains the text from
 // the 3 messages
 
 // STEP 2
@@ -26,19 +26,20 @@ console.log(errorEl)
 // Establish a variable for the `#add-message-button`
 // Recall the `errorEl` variable is already established
 
-// STEP 6
+// STEP 7
 // Define a new function that checks the text in the `#message-input` element
 // If the content is less than 3 characters long, remove the `.hide` class from the `errorEl` element AND set `.disabled` property to `true` on the button
 // If the content is 3 or more characters long, add the `.hide` class to the `errorEl` element AND set `.disabled` property to `false` on the button
 
-// STEP 7
+// STEP 8
 // Attach an "oninput" eventHandler to the `#message-input` element, using the above function as the callback
 
-// STEP 8
+// STEP 9
 // Define a new function that:
 // A) Adds the current content of the `#message-input` element to the `data` Array
 // B) Clears the current content of the `#message-input` element
 // C) Calls the `populateMessages()` function
+// D) Set `disabled` on button to `true`
 
-// STEP 9
+// STEP 10
 // Attach an "onclick" eventHandler to the `#add-message-button` element, using the above function as the callback
